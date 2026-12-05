@@ -1,0 +1,7 @@
+id,completed,practice_acceptable,transfer
+01,yes,yes,pass
+02,yes,yes,not_met
+03,yes,yes,not_met
+04,yes,yes,not_met
+05,yes,no,pass
+06,no,unknown,unknown
